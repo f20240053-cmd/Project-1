@@ -1,0 +1,12 @@
+# Tested ranges. After a working install: pip freeze > requirements-lock.txt and commit it.
+numpy>=1.26
+pillow>=10.0
+pyyaml>=6.0
+matplotlib>=3.8
+psutil>=5.9
+ultralytics>=8.3.0        # AGPL-3.0; pulls in torch and torchvision
+onnx>=1.16
+onnxslim>=0.1.30          # used by ultralytics' simplify=True
+onnxruntime>=1.18         # onnxruntime-gpu for CUDA/TensorRT providers
+pytest>=8.0
+# optional: onnxconverter-common (FP16 export)
